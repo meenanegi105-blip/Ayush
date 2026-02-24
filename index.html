@@ -3,24 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Embedded Systems Showcase</title>
+    <title>Embedded World - Arduino & ESP</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f4f4; margin: 0; color: #333; }
+        header { background: #00878f; color: white; padding: 20px; text-align: center; }
+        .container { display: flex; flex-wrap: wrap; justify-content: center; padding: 20px; }
+        .card { 
+            background: white; border-radius: 10px; margin: 15px; padding: 20px; 
+            width: 250px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        h3 { color: #005f66; border-bottom: 2px solid #00878f; padding-bottom: 5px; }
+        .footer { text-align: center; padding: 20px; background: #333; color: white; margin-top: 20px; }
+        .badge { background: #e67e22; color: white; padding: 3px 8px; border-radius: 5px; font-size: 0.8em; }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Welcome to the Embedded Systems Showcase</h1>
-    </header>
-    <main>
-        <section>
-            <h2>Featured Projects</h2>
-            <ul>
-                <li>Project 1: Smart Home Controller</li>
-                <li>Project 2: Autonomous Mobile Robot</li>
-                <li>Project 3: Wearable Health Monitor</li>
-            </ul>
-        </section>
-    </main>
-    <footer>
-        <p>© 2026 Embedded Systems Showcase</p>
-    </footer>
+
+<header>
+    <h1>Project Hardware Showcase</h1>
+    <p>Arduino, ESP & Raspberry Pi Hub</p>
+</header>
+
+<div class="container">
+    <!-- Arduino Nano -->
+    <div class="card">
+        <h3>Arduino Nano</h3>
+        <p>Chota size, bada kaam. Breadboard friendly projects ke liye best hai.</p>
+        <span class="badge">Compact</span>
+    </div>
+
+    <!-- Arduino Mega -->
+    <div class="card">
+        <h3>Arduino Mega</h3>
+        <p>Zyada pins (54 Digital I/O) aur memory. Complex 3D printers aur robotics ke liye.</p>
+        <span class="badge">Powerful</span>
+    </div>
+
+    <!-- SMD Components -->
+    <div class="card">
+        <h3>SMD Tech</h3>
+        <p>Surface Mount Devices (SMD) ka use karke apne PCB ko slim aur professional banayein.</p>
+        <span class="badge">Professional</span>
+    </div>
+
+    <!-- ESP Series -->
+    <div class="card">
+        <h3>ESP32 / ESP8266</h3>
+        <p>Built-in Wi-Fi aur Bluetooth. IoT (Internet of Things) projects ki jaan.</p>
+        <span class="badge">IoT Ready</span>
+    </div>
+
+    <!-- Raspberry Pi -->
+    <div class="card">
+        <h3>Raspberry Pi</h3>
+        <p>Sirf microcontroller nahi, ye ek poora mini-computer hai (Linux based).</p>
+        <span class="badge">Advanced</span>
+    </div>
+</div>
+
+<div class="footer">
+    <p>Banaaya gaya hai Embedded Enthusiasts ke liye!</p>
+</div>
+
 </body>
 </html>
